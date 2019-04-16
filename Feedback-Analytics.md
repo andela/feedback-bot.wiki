@@ -30,4 +30,4 @@ This view shows a pie chart of the Developer Framework attributes touched by the
 ### Skills chart
 This view shows a pie chart of the Developer Framework skills touched by the instances of feedback given over a period of time.
 
-![image](https://user-images.githubusercontent.com/6097630/56229985-22a11b80-6073-11e9-8a7f-c5f30bf75141.png)
+![image](https://user-images.githubusercontent.com/6097630/56230099-77dd2d00-6073-11e9-91b6-5cb6e47695c1.png)
