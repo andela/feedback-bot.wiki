@@ -10,5 +10,8 @@
     * The __Type__ field is an optional field in which you specify if you want to see instances of positive or negative feedback. Leave this blank to see all feedback types.
     * The __From__ and __To__ fields are date fields. Only feedback instances given within the period marked by those dates will be considered.
     * The __Analytics Type__ field gives you the opportunity to specify how you want the data to be presented. The available types are discussed below.
+* On submitting the dialog a link is generated and sent to you on Slack.
+    * ![image](https://user-images.githubusercontent.com/6097630/56229182-3a77a000-6071-11e9-863a-be59af2fe94c.png)
+    * Click on the link to view the info on a browser.
 
-### Feedback Analytics
+### Table of feedback instances
