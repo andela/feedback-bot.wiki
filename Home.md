@@ -13,6 +13,8 @@ You no longer have to wait until the time to rate fellows on LMS or Pulse to rec
     * ![image](https://user-images.githubusercontent.com/6097630/52912189-4d0e6c80-32ae-11e9-9fd6-bc0ecaf6051f.png)
 * Feedback can be given on a job well-done or an area of improvement.
     * ![image](https://user-images.githubusercontent.com/6097630/52912205-8cd55400-32ae-11e9-9e08-186aa4b72865.png)
+* If you prefer to enter the feedback yourself (instead of marking an existing Slack message as feedback) you can run the `/feedback-bot` slash command.
+    * ![image](https://user-images.githubusercontent.com/6097630/56217944-fded7980-605b-11e9-88de-205b231f9fa4.png)
 * After you submit the dialog you get a confirmation that the feedback has been recorded. This confirmation will be sent either as an [_ephemeral_ message](https://api.slack.com/methods/chat.postEphemeral) (as shown below) or a direct message from the __Andela Teams__ bot.
     * ![image](https://user-images.githubusercontent.com/6097630/52912240-e178cf00-32ae-11e9-8eed-663580c274f7.png)
 * The users being targeted by the recorded feedback are also informed of the feedback via direct messages from the `Andela Teams` bot.
