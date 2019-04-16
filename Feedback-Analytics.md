@@ -9,6 +9,7 @@
     * The __Feedback Recipient__ field is an optional field. Choose a user to see the pieces of feedback given to that user. Choose a channel or a multi-DM to see the pieces of feedback given to all users in that channel or multi-DM. Leave this blank to see the pieces of feedback given to all users.
     * The __Type__ field is an optional field in which you specify if you want to see instances of positive or negative feedback. Leave this blank to see all feedback types.
     * The __From__ and __To__ fields are date fields. Only feedback instances given within the period marked by those dates will be considered.
+    * The __Analytics Types__ field gives you the opportunity to specify how you want the data to be presented.
 
 there are 4? types
 
