@@ -25,4 +25,9 @@ This view shows a time series graph of feedback instances. This is useful for kn
 ### Attributes chart
 This view shows a pie chart of the Developer Framework attributes touched by the instances of feedback given over a period of time.
 
-![image](https://user-images.githubusercontent.com/6097630/56229510-f89b2980-6071-11e9-8b68-bf9962e74717.png)
+![image](https://user-images.githubusercontent.com/6097630/56229985-22a11b80-6073-11e9-8a7f-c5f30bf75141.png)
+
+### Skills chart
+This view shows a pie chart of the Developer Framework skills touched by the instances of feedback given over a period of time.
+
+![image](https://user-images.githubusercontent.com/6097630/56229985-22a11b80-6073-11e9-8a7f-c5f30bf75141.png)
