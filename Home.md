@@ -25,4 +25,4 @@ You no longer have to wait until the time to rate fellows on LMS or Pulse to rec
     * ![image](https://user-images.githubusercontent.com/6097630/56220755-e06ede80-6060-11e9-9493-f9a67d645933.png)
 
 ### Feedback Analytics
-_Coming soon!_
+Go [here](Feedback-Analytics).
