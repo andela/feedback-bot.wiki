@@ -15,3 +15,6 @@
     * Click on the link to view the info on a browser.
 
 ### Table of feedback instances
+This view simply list feedback instances in a tabular form.
+
+![image](https://user-images.githubusercontent.com/6097630/56229510-f89b2980-6071-11e9-8b68-bf9962e74717.png)
