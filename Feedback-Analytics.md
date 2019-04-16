@@ -6,7 +6,8 @@
     * ![image](https://user-images.githubusercontent.com/6097630/56219138-237b8280-605e-11e9-9e1e-b065ba17bf7d.png)
 * This brings up a __Feedback Analytics__ dialog.
     * ![image](https://user-images.githubusercontent.com/6097630/56227812-34cc8b00-606e-11e9-9848-c231948189f0.png)
-    * The __Feedback recipient__ field is an optional field. Choose a user to view the pieces of feedback given to that user. Choose a channel or a multi-DM to view the pieces of feedback given to all users in that channel or multi-DM. Leave this blank to view the pieces of feedback given to all users.
+    * The __Feedback Recipient__ field is an optional field. Choose a user to see the pieces of feedback given to that user. Choose a channel or a multi-DM to see the pieces of feedback given to all users in that channel or multi-DM. Leave this blank to see the pieces of feedback given to all users.
+    * The __Type__ field is an optional field in which you specify if you want to see instances of positive or negative feedback. Leave this blank to see all feedback types.
 
 there are 4? types
 
