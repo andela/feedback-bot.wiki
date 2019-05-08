@@ -22,6 +22,8 @@ This view simply lists feedback instances in a tabular form.
 ### Distribution of feedback instances over time
 This view shows a time series graph of feedback instances. This is useful for knowing if the number of pieces of feedback given is falling/rising over a period of time.
 
+![image](https://user-images.githubusercontent.com/6097630/57380863-b2814380-71a1-11e9-911f-637c304e0f21.png)
+
 ### Attributes chart
 This view shows a pie chart of the Developer Framework attributes touched by the instances of feedback given over a period of time.
 
